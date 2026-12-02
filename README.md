@@ -1,2 +1,1 @@
-# sada
-open source app for tracking tasks and studying
+Hello! I'm still setting up this repository. As this is my first GitHub repo AND open source project, I still need to learn lots of things regarding project management, pull requests, commits and such.
